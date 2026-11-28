@@ -1,0 +1,12 @@
+**/target
+**/node_modules
+**/dist
+**/.git
+**/.idea
+**/.vscode
+**/.settings
+**/.classpath
+**/.project
+**/*.log
+**/*.iml
+careerlink-frontend/.vite

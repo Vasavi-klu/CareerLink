@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your values.
+
+aws_region      = "us-east-1"
+ami_id          = "ami-xxxxxxxxxxxxxxxxx"   # Amazon Linux 2023 x86_64 in your region
+instance_type   = "t2.medium"
+public_key_path = "~/.ssh/id_rsa.pub"
+github_owner    = "Vasavi-klu"
+github_repo     = "CareerLink"
+github_branch   = "main"

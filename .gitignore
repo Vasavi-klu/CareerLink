@@ -38,3 +38,13 @@ careerlink-frontend/*.local
 # H2 / test data
 *.mv.db
 *.trace.db
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.backup
+terraform/terraform.tfvars
+terraform/.terraform.lock.hcl
+
+# Docker volumes
+postgres-data/
