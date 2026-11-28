@@ -1,0 +1,40 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.log
+*.swp
+*.swo
+.DS_Store
+
+# Spring Boot
+*.log
+logs/
+
+# Node / frontend
+careerlink-frontend/node_modules/
+careerlink-frontend/dist/
+careerlink-frontend/build/
+careerlink-frontend/.vite/
+careerlink-frontend/*.local
+
+# Environment & secrets
+.env
+.env.local
+*.properties.bak
+
+# H2 / test data
+*.mv.db
+*.trace.db
